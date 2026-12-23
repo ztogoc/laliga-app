@@ -6,20 +6,12 @@
     "escudo_title": "Alavés",
     "jugadores": [
       {
-        "nombre": "Novoa",
-        "url": "https://www.jornadaperfecta.com/jugador/novoa",
-        "motivo_lesion": "Molestias en la rodilla",
-        "vuelta_estimada": "Vuelta indefinida",
-        "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/novoa"
-      },
-      {
-        "nombre": "Boyé",
-        "url": "https://www.jornadaperfecta.com/jugador/boye",
-        "motivo_lesion": "Recuperación de lesión muscular",
-        "vuelta_estimada": "Finales de diciembre",
-        "posicion": "DL",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/boye"
+        "nombre": "Guevara",
+        "url": "https://www.jornadaperfecta.com/jugador/guevara",
+        "motivo_lesion": "Fractura del arco cigomático izquierdo",
+        "vuelta_estimada": "Principios de enero",
+        "posicion": "MC",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/guevara"
       },
       {
         "nombre": "Facundo Garcés",
@@ -28,6 +20,14 @@
         "vuelta_estimada": "Principios de junio",
         "posicion": "DF",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/facundo-garces"
+      },
+      {
+        "nombre": "Novoa",
+        "url": "https://www.jornadaperfecta.com/jugador/novoa",
+        "motivo_lesion": "Rotura del ligamento colateral medial de su rodilla izquierda",
+        "vuelta_estimada": "Principios de febrero",
+        "posicion": "DF",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/novoa"
       },
       {
         "nombre": "Mikel Rodriguez",
@@ -46,6 +46,14 @@
     "escudo_title": "Athletic",
     "jugadores": [
       {
+        "nombre": "Yeray",
+        "url": "https://www.jornadaperfecta.com/jugador/yeray",
+        "motivo_lesion": "lesión moderada en el sóleo de su pierna izquierda",
+        "vuelta_estimada": "Principios de enero",
+        "posicion": "DF",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/yeray"
+      },
+      {
         "nombre": "Egiluz",
         "url": "https://www.jornadaperfecta.com/jugador/egiluz",
         "motivo_lesion": "Rotura de la plastia del ligamento cruzado anterior de la rodilla derecha",
@@ -62,12 +70,28 @@
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/guruzeta"
       },
       {
-        "nombre": "Yeray",
-        "url": "https://www.jornadaperfecta.com/jugador/yeray",
-        "motivo_lesion": "lesión moderada en el sóleo de su pierna izquierda",
-        "vuelta_estimada": "Principios de enero",
-        "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/yeray"
+        "nombre": "De Galarreta",
+        "url": "https://www.jornadaperfecta.com/jugador/de-galarreta",
+        "motivo_lesion": "Lesión muscular de carácter moderado en el bíceps femoral",
+        "vuelta_estimada": "Mediados de enero",
+        "posicion": "MC",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/de-galarreta"
+      },
+      {
+        "nombre": "Beñat Prados",
+        "url": "https://www.jornadaperfecta.com/jugador/benat-prados",
+        "motivo_lesion": "Rotura del ligamento cruzado anterior de la rodilla derecha",
+        "vuelta_estimada": "Finales de septiembre",
+        "posicion": "MC",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/benat-prados"
+      },
+      {
+        "nombre": "Gerenabarrena",
+        "url": "https://www.jornadaperfecta.com/jugador/gerenabarrena",
+        "motivo_lesion": "Esguince del ligamento lateral interno de la rodilla izquierda",
+        "vuelta_estimada": "Mediados de enero",
+        "posicion": "MC",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/gerenabarrena"
       }
     ]
   },
@@ -78,22 +102,6 @@
     "escudo_title": "Atlético",
     "jugadores": [
       {
-        "nombre": "Grimaldo",
-        "url": "https://www.jornadaperfecta.com/jugador/grimaldo",
-        "motivo_lesion": "Fatiga muscular",
-        "vuelta_estimada": "Vuelta inminente",
-        "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/grimaldo"
-      },
-      {
-        "nombre": "Sørloth",
-        "url": "https://www.jornadaperfecta.com/jugador/sorloth",
-        "motivo_lesion": "Lesión muscular en la pierna derecha",
-        "vuelta_estimada": "Finales de diciembre",
-        "posicion": "DL",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/sorloth"
-      },
-      {
         "nombre": "Julián Alvarez",
         "url": "https://www.jornadaperfecta.com/jugador/julian-alvarez",
         "motivo_lesion": "Traumatismo en el pie",
@@ -102,12 +110,36 @@
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/julian-alvarez"
       },
       {
+        "nombre": "Cristian Romero",
+        "url": "https://www.jornadaperfecta.com/jugador/cristian-romero",
+        "motivo_lesion": "Calambres",
+        "vuelta_estimada": "Finales de diciembre",
+        "posicion": "DF",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/cristian-romero"
+      },
+      {
+        "nombre": "Sørloth",
+        "url": "https://www.jornadaperfecta.com/jugador/sorloth",
+        "motivo_lesion": "Lesión muscular en la pierna derecha",
+        "vuelta_estimada": "Principios de enero",
+        "posicion": "DL",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/sorloth"
+      },
+      {
         "nombre": "Lookman",
         "url": "https://www.jornadaperfecta.com/jugador/lookman",
         "motivo_lesion": "Esguince moderado en su rodilla izquierda",
         "vuelta_estimada": "Principios de enero",
         "posicion": "DL",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/lookman"
+      },
+      {
+        "nombre": "Hjulmand",
+        "url": "https://www.jornadaperfecta.com/jugador/hjulmand",
+        "motivo_lesion": "Lesión muscular en el muslo izquierdo",
+        "vuelta_estimada": "Mediados de enero",
+        "posicion": "MC",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/hjulmand"
       },
       {
         "nombre": "Baena",
@@ -126,28 +158,12 @@
     "escudo_title": "Barcelona",
     "jugadores": [
       {
-        "nombre": "Espart",
-        "url": "https://www.jornadaperfecta.com/jugador/espart",
-        "motivo_lesion": "Sindesmosis del tobillo derecho",
-        "vuelta_estimada": "Mediados de diciembre",
-        "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/espart"
-      },
-      {
-        "nombre": "Christensen",
-        "url": "https://www.jornadaperfecta.com/jugador/christensen",
-        "motivo_lesion": "Lesión muscular no definida",
-        "vuelta_estimada": "Vuelta indefinida",
-        "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/christensen"
-      },
-      {
-        "nombre": "Pedri",
-        "url": "https://www.jornadaperfecta.com/jugador/pedri",
-        "motivo_lesion": "Pequeña lesión muscular en el aductor",
-        "vuelta_estimada": "Mediados de diciembre",
-        "posicion": "MC",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/pedri"
+        "nombre": "Joan García",
+        "url": "https://www.jornadaperfecta.com/jugador/joan-garcia",
+        "motivo_lesion": "Fractura en la nariz",
+        "vuelta_estimada": "Principios de enero",
+        "posicion": "PT",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/joan-garcia"
       },
       {
         "nombre": "Abdelkarim",
@@ -158,20 +174,28 @@
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/abdelkarim"
       },
       {
-        "nombre": "De Jong",
-        "url": "https://www.jornadaperfecta.com/jugador/de-jong",
-        "motivo_lesion": "Lesión en el gemelo interno de la pierna izquierda",
-        "vuelta_estimada": "Mediados de enero",
-        "posicion": "MC",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/de-jong"
-      },
-      {
         "nombre": "Yamal",
         "url": "https://www.jornadaperfecta.com/jugador/yamal",
         "motivo_lesion": "Pequeña lesión en el bíceps femoral del muslo derecho",
         "vuelta_estimada": "Principios de enero",
         "posicion": "DL",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/yamal"
+      },
+      {
+        "nombre": "Christensen",
+        "url": "https://www.jornadaperfecta.com/jugador/christensen",
+        "motivo_lesion": "Lesión muscular no definida",
+        "vuelta_estimada": "Vuelta indefinida",
+        "posicion": "DF",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/christensen"
+      },
+      {
+        "nombre": "De Jong",
+        "url": "https://www.jornadaperfecta.com/jugador/de-jong",
+        "motivo_lesion": "Lesión en el gemelo interno de la pierna izquierda",
+        "vuelta_estimada": "Mediados de enero",
+        "posicion": "MC",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/de-jong"
       },
       {
         "nombre": "Roony",
@@ -190,12 +214,20 @@
     "escudo_title": "Betis",
     "jugadores": [
       {
-        "nombre": "Fornals",
-        "url": "https://www.jornadaperfecta.com/jugador/fornals",
-        "motivo_lesion": "Contractura muscular",
-        "vuelta_estimada": "Finales de diciembre",
-        "posicion": "MC",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/fornals"
+        "nombre": "Valentín Gómez",
+        "url": "https://www.jornadaperfecta.com/jugador/valentin-gomez",
+        "motivo_lesion": "Corte en la espalda",
+        "vuelta_estimada": "Principios de enero",
+        "posicion": "DF",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/valentin-gomez"
+      },
+      {
+        "nombre": "Bellerín",
+        "url": "https://www.jornadaperfecta.com/jugador/bellerin",
+        "motivo_lesion": "Golpe en la cabeza",
+        "vuelta_estimada": "Principios de enero",
+        "posicion": "DF",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/bellerin"
       },
       {
         "nombre": "Ceballos",
@@ -206,20 +238,20 @@
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/ceballos"
       },
       {
-        "nombre": "Valentín Gómez",
-        "url": "https://www.jornadaperfecta.com/jugador/valentin-gomez",
-        "motivo_lesion": "Corte en la espalda",
-        "vuelta_estimada": "Principios de enero",
-        "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/valentin-gomez"
-      },
-      {
         "nombre": "Antony",
         "url": "https://www.jornadaperfecta.com/jugador/antony",
         "motivo_lesion": "Pinchazo en el isquio",
         "vuelta_estimada": "Vuelta indefinida",
         "posicion": "DL",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/antony"
+      },
+      {
+        "nombre": "Fornals",
+        "url": "https://www.jornadaperfecta.com/jugador/fornals",
+        "motivo_lesion": "Contractura muscular",
+        "vuelta_estimada": "Principios de enero",
+        "posicion": "MC",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/fornals"
       },
       {
         "nombre": "Lo Celso",
@@ -237,6 +269,14 @@
     "escudo_url": "https://cdn.biwenger.com/i/t/5.png",
     "escudo_title": "Celta",
     "jugadores": [
+      {
+        "nombre": "Starfelt",
+        "url": "https://www.jornadaperfecta.com/jugador/starfelt",
+        "motivo_lesion": "Lesión en los isquiotibiales",
+        "vuelta_estimada": "Vuelta indefinida",
+        "posicion": "DF",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/starfelt"
+      },
       {
         "nombre": "Álvaro Núñez",
         "url": "https://www.jornadaperfecta.com/jugador/alvaro-nunez",
@@ -260,6 +300,14 @@
         "vuelta_estimada": "Principios de enero",
         "posicion": "DL",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/iago-aspas"
+      },
+      {
+        "nombre": "Borja Iglesias",
+        "url": "https://www.jornadaperfecta.com/jugador/borja-iglesias",
+        "motivo_lesion": "Molestias en el gemelo y en el sóleo izquierdo",
+        "vuelta_estimada": "Principios de enero",
+        "posicion": "DL",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/borja-iglesias"
       }
     ]
   },
@@ -270,12 +318,12 @@
     "escudo_title": "Deportivo",
     "jugadores": [
       {
-        "nombre": "Bright Ede",
-        "url": "https://www.jornadaperfecta.com/jugador/bright-ede",
-        "motivo_lesion": "Molestias en el tendón rotuliano",
+        "nombre": "David Mella",
+        "url": "https://www.jornadaperfecta.com/jugador/david-mella",
+        "motivo_lesion": "Herida en el gemelo",
         "vuelta_estimada": "Finales de diciembre",
-        "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/bright-ede"
+        "posicion": "DL",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/david-mella"
       },
       {
         "nombre": "Noé Carrillo",
@@ -284,6 +332,22 @@
         "vuelta_estimada": "Principios de enero",
         "posicion": "MC",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/noe-carrillo"
+      },
+      {
+        "nombre": "Bright Ede",
+        "url": "https://www.jornadaperfecta.com/jugador/bright-ede",
+        "motivo_lesion": "Molestias en el tendón rotuliano",
+        "vuelta_estimada": "Principios de enero",
+        "posicion": "DF",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/bright-ede"
+      },
+      {
+        "nombre": "Eddahchouri",
+        "url": "https://www.jornadaperfecta.com/jugador/eddahchouri",
+        "motivo_lesion": "Molestias sin determinar",
+        "vuelta_estimada": "Vuelta indefinida",
+        "posicion": "DL",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/eddahchouri"
       }
     ]
   },
@@ -293,30 +357,6 @@
     "escudo_url": "https://cdn.biwenger.com/i/t/75.png",
     "escudo_title": "Elche",
     "jugadores": [
-      {
-        "nombre": "Gonzalo Villar",
-        "url": "https://www.jornadaperfecta.com/jugador/gonzalo-villar",
-        "motivo_lesion": "Sobrecarga muscular",
-        "vuelta_estimada": "Vuelta inminente",
-        "posicion": "MC",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/gonzalo-villar"
-      },
-      {
-        "nombre": "Rubén Sánchez",
-        "url": "https://www.jornadaperfecta.com/jugador/ruben-sanchez",
-        "motivo_lesion": "Lesión muscular de grado I en el aductor de la pierna derecha",
-        "vuelta_estimada": "Finales de diciembre",
-        "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/ruben-sanchez"
-      },
-      {
-        "nombre": "Bigas",
-        "url": "https://www.jornadaperfecta.com/jugador/bigas",
-        "motivo_lesion": "Molestias musculares",
-        "vuelta_estimada": "Vuelta indefinida",
-        "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/bigas"
-      },
       {
         "nombre": "Yago Santiago",
         "url": "https://www.jornadaperfecta.com/jugador/yago-santiago",
@@ -332,6 +372,14 @@
         "vuelta_estimada": "Principios de enero",
         "posicion": "MC",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/lemar"
+      },
+      {
+        "nombre": "Bigas",
+        "url": "https://www.jornadaperfecta.com/jugador/bigas",
+        "motivo_lesion": "Molestias en el bíceps femoral de la pierna izquierda",
+        "vuelta_estimada": "Principios de enero",
+        "posicion": "DF",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/bigas"
       }
     ]
   },
@@ -345,7 +393,7 @@
         "nombre": "Kike García",
         "url": "https://www.jornadaperfecta.com/jugador/kike-garcia",
         "motivo_lesion": "Lesión en el tendón del bíceps femoral",
-        "vuelta_estimada": "Finales de diciembre",
+        "vuelta_estimada": "Principios de enero",
         "posicion": "DL",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/kike-garcia"
       },
@@ -364,6 +412,14 @@
         "vuelta_estimada": "Vuelta indefinida",
         "posicion": "MC",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/moscardo"
+      },
+      {
+        "nombre": "Expósito",
+        "url": "https://www.jornadaperfecta.com/jugador/exposito",
+        "motivo_lesion": "Luxación acromioclavicular en el hombro derecho",
+        "vuelta_estimada": "Vuelta indefinida",
+        "posicion": "MC",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/exposito"
       }
     ]
   },
@@ -374,28 +430,28 @@
     "escudo_title": "Getafe",
     "jugadores": [
       {
-        "nombre": "Carvajal",
-        "url": "https://www.jornadaperfecta.com/jugador/carvajal",
-        "motivo_lesion": "Lesión muscular en su pierna izquierda",
+        "nombre": "Mario Martín",
+        "url": "https://www.jornadaperfecta.com/jugador/mario-martin",
+        "motivo_lesion": "Golpe en la rodilla",
         "vuelta_estimada": "Finales de diciembre",
-        "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/carvajal"
+        "posicion": "MC",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/mario-martin"
       },
       {
-        "nombre": "Djené",
-        "url": "https://www.jornadaperfecta.com/jugador/djene",
+        "nombre": "Mangala",
+        "url": "https://www.jornadaperfecta.com/jugador/mangala",
         "motivo_lesion": "Lesión muscular en su pierna izquierda",
-        "vuelta_estimada": "Finales de diciembre",
-        "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/djene"
-      },
-      {
-        "nombre": "Terrats",
-        "url": "https://www.jornadaperfecta.com/jugador/terrats",
-        "motivo_lesion": "Lesión muscular",
         "vuelta_estimada": "Vuelta indefinida",
         "posicion": "MC",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/terrats"
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/mangala"
+      },
+      {
+        "nombre": "Kiko Femenía",
+        "url": "https://www.jornadaperfecta.com/jugador/kiko-femenia",
+        "motivo_lesion": "Molestias sin determinar",
+        "vuelta_estimada": "Vuelta indefinida",
+        "posicion": "DF",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/kiko-femenia"
       },
       {
         "nombre": "Uche",
@@ -412,14 +468,6 @@
         "vuelta_estimada": "Vuelta indefinida",
         "posicion": "DL",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/juanmi"
-      },
-      {
-        "nombre": "Mangala",
-        "url": "https://www.jornadaperfecta.com/jugador/mangala",
-        "motivo_lesion": "Lesión muscular en su pierna izquierda",
-        "vuelta_estimada": "Vuelta indefinida",
-        "posicion": "MC",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/mangala"
       }
     ]
   },
@@ -462,36 +510,28 @@
     "escudo_title": "Málaga",
     "jugadores": [
       {
-        "nombre": "Larrubia",
-        "url": "https://www.jornadaperfecta.com/jugador/larrubia",
-        "motivo_lesion": "Ausente en el entrenamiento",
-        "vuelta_estimada": "Vuelta inminente",
-        "posicion": "DL",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/larrubia"
-      },
-      {
-        "nombre": "Recio",
-        "url": "https://www.jornadaperfecta.com/jugador/recio",
-        "motivo_lesion": "Ausente en el entrenamiento",
-        "vuelta_estimada": "Vuelta inminente",
-        "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/recio"
-      },
-      {
         "nombre": "José Salinas",
         "url": "https://www.jornadaperfecta.com/jugador/jose-salinas",
-        "motivo_lesion": "Molestias sin determinar",
-        "vuelta_estimada": "Vuelta indefinida",
+        "motivo_lesion": "Fractura en la nariz",
+        "vuelta_estimada": "Principios de enero",
         "posicion": "DF",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/jose-salinas"
       },
       {
-        "nombre": "Murillo",
-        "url": "https://www.jornadaperfecta.com/jugador/murillo",
+        "nombre": "Dotor",
+        "url": "https://www.jornadaperfecta.com/jugador/dotor",
+        "motivo_lesion": "Lesión en el bíceps femoral de su pierna derecha",
+        "vuelta_estimada": "Principios de enero",
+        "posicion": "MC",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/dotor"
+      },
+      {
+        "nombre": "Calero",
+        "url": "https://www.jornadaperfecta.com/jugador/calero",
         "motivo_lesion": "Molestias musculares",
-        "vuelta_estimada": "Finales de diciembre",
+        "vuelta_estimada": "Vuelta indefinida",
         "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/murillo"
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/calero"
       },
       {
         "nombre": "Lobete",
@@ -524,14 +564,6 @@
         "vuelta_estimada": "Mediados de febrero",
         "posicion": "DF",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/rafita"
-      },
-      {
-        "nombre": "Dotor",
-        "url": "https://www.jornadaperfecta.com/jugador/dotor",
-        "motivo_lesion": "Lesión en el bíceps femoral de su pierna derecha",
-        "vuelta_estimada": "Principios de enero",
-        "posicion": "MC",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/dotor"
       }
     ]
   },
@@ -542,36 +574,12 @@
     "escudo_title": "Osasuna",
     "jugadores": [
       {
-        "nombre": "Del Castillo",
-        "url": "https://www.jornadaperfecta.com/jugador/del-castillo",
-        "motivo_lesion": "Cuadro febril",
-        "vuelta_estimada": "Vuelta inminente",
-        "posicion": "DL",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/del-castillo"
-      },
-      {
-        "nombre": "Bretones",
-        "url": "https://www.jornadaperfecta.com/jugador/bretones",
-        "motivo_lesion": "Lesión muscular en el sóleo de la pierna izquierda",
-        "vuelta_estimada": "Finales de diciembre",
-        "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/bretones"
-      },
-      {
         "nombre": "Aitor Fernández",
         "url": "https://www.jornadaperfecta.com/jugador/aitor-fernandez",
         "motivo_lesion": "Lesión muscular en el gemelo interno de la pierna derecha",
-        "vuelta_estimada": "Finales de diciembre",
+        "vuelta_estimada": "Principios de enero",
         "posicion": "PT",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/aitor-fernandez"
-      },
-      {
-        "nombre": "Moi Gómez",
-        "url": "https://www.jornadaperfecta.com/jugador/moi-gomez",
-        "motivo_lesion": "Molestias musculares",
-        "vuelta_estimada": "Vuelta indefinida",
-        "posicion": "MC",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/moi-gomez"
       }
     ]
   },
@@ -582,30 +590,6 @@
     "escudo_title": "Racing",
     "jugadores": [
       {
-        "nombre": "Pablo Ramón",
-        "url": "https://www.jornadaperfecta.com/jugador/pablo-ramon",
-        "motivo_lesion": "Rotura de fibras en los isquiotibiales del muslo derecho",
-        "vuelta_estimada": "Finales de diciembre",
-        "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/pablo-ramon"
-      },
-      {
-        "nombre": "Pablo García",
-        "url": "https://www.jornadaperfecta.com/jugador/pablo-garcia",
-        "motivo_lesion": "Rotura de fibras en los isquiotibiales de la pierna izquierda",
-        "vuelta_estimada": "Finales de diciembre",
-        "posicion": "DL",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/pablo-garcia"
-      },
-      {
-        "nombre": "Mantilla",
-        "url": "https://www.jornadaperfecta.com/jugador/mantilla",
-        "motivo_lesion": "Rotura del ligamento cruzado anterior de la rodilla derecha",
-        "vuelta_estimada": "Principios de julio",
-        "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/mantilla"
-      },
-      {
         "nombre": "Maguette Gueye",
         "url": "https://www.jornadaperfecta.com/jugador/maguette-gueye",
         "motivo_lesion": "Lesión muscular en los isquiotibiales del muslo derecho",
@@ -614,12 +598,36 @@
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/maguette-gueye"
       },
       {
+        "nombre": "Pablo Ramón",
+        "url": "https://www.jornadaperfecta.com/jugador/pablo-ramon",
+        "motivo_lesion": "Rotura de fibras en los isquiotibiales del muslo derecho",
+        "vuelta_estimada": "Principios de enero",
+        "posicion": "DF",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/pablo-ramon"
+      },
+      {
+        "nombre": "Pablo García",
+        "url": "https://www.jornadaperfecta.com/jugador/pablo-garcia",
+        "motivo_lesion": "Rotura de fibras en los isquiotibiales de la pierna izquierda",
+        "vuelta_estimada": "Principios de enero",
+        "posicion": "DL",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/pablo-garcia"
+      },
+      {
         "nombre": "Andrés Martín",
         "url": "https://www.jornadaperfecta.com/jugador/andres-martin",
         "motivo_lesion": "Rotura de fibras en los isquiotibiales del muslo izquierdo",
         "vuelta_estimada": "Principios de enero",
         "posicion": "DL",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/andres-martin"
+      },
+      {
+        "nombre": "Mantilla",
+        "url": "https://www.jornadaperfecta.com/jugador/mantilla",
+        "motivo_lesion": "Rotura del ligamento cruzado anterior de la rodilla derecha",
+        "vuelta_estimada": "Principios de julio",
+        "posicion": "DF",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/mantilla"
       }
     ]
   },
@@ -630,18 +638,10 @@
     "escudo_title": "Rayo Vallecano",
     "jugadores": [
       {
-        "nombre": "Vertrouwd",
-        "url": "https://www.jornadaperfecta.com/jugador/vertrouwd",
-        "motivo_lesion": "Molestias musculares",
-        "vuelta_estimada": "Vuelta indefinida",
-        "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/vertrouwd"
-      },
-      {
         "nombre": "Lejeune",
         "url": "https://www.jornadaperfecta.com/jugador/lejeune",
-        "motivo_lesion": "Molestias en el muslo izquierdo",
-        "vuelta_estimada": "Vuelta indefinida",
+        "motivo_lesion": "Lesión muscular",
+        "vuelta_estimada": "Principios de enero",
         "posicion": "DF",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/lejeune"
       },
@@ -670,14 +670,6 @@
     "escudo_title": "Real Madrid",
     "jugadores": [
       {
-        "nombre": "Vinícius Jr",
-        "url": "https://www.jornadaperfecta.com/jugador/vinicius-jr",
-        "motivo_lesion": "Pequeño golpe",
-        "vuelta_estimada": "Vuelta inminente",
-        "posicion": "DL",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/vinicius-jr"
-      },
-      {
         "nombre": "Rodrygo",
         "url": "https://www.jornadaperfecta.com/jugador/rodrygo",
         "motivo_lesion": "Rotura del ligamento cruzado anterior y la rotura del menisco externo de la pierna derecha",
@@ -686,20 +678,20 @@
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/rodrygo"
       },
       {
-        "nombre": "Asencio",
-        "url": "https://www.jornadaperfecta.com/jugador/asencio",
-        "motivo_lesion": "Fractura por estrés en la tibia de la pierna derecha",
-        "vuelta_estimada": "Principios de enero",
-        "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/asencio"
-      },
-      {
         "nombre": "Huijsen",
         "url": "https://www.jornadaperfecta.com/jugador/huijsen",
         "motivo_lesion": "Esguince en el ligamento lateral externo de la rodilla derecha",
         "vuelta_estimada": "Principios de enero",
         "posicion": "DF",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/huijsen"
+      },
+      {
+        "nombre": "Asencio",
+        "url": "https://www.jornadaperfecta.com/jugador/asencio",
+        "motivo_lesion": "Recaída de fractura en la tibia de la pierna derecha",
+        "vuelta_estimada": "Mediados de febrero",
+        "posicion": "DF",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/asencio"
       }
     ]
   },
@@ -710,20 +702,28 @@
     "escudo_title": "Real Sociedad",
     "jugadores": [
       {
-        "nombre": "Soler",
-        "url": "https://www.jornadaperfecta.com/jugador/soler",
-        "motivo_lesion": "Molestias físicas",
-        "vuelta_estimada": "Mediados de diciembre",
-        "posicion": "MC",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/soler"
-      },
-      {
         "nombre": "Odriozola",
         "url": "https://www.jornadaperfecta.com/jugador/odriozola",
         "motivo_lesion": "Rotura del ligamento cruzado anterior",
         "vuelta_estimada": "Principios de enero",
         "posicion": "DF",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/odriozola"
+      },
+      {
+        "nombre": "Gorrotxategi",
+        "url": "https://www.jornadaperfecta.com/jugador/gorrotxategi",
+        "motivo_lesion": "Fractura no desplazada de los huesos propios de la nariz",
+        "vuelta_estimada": "Principios de enero",
+        "posicion": "MC",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/gorrotxategi"
+      },
+      {
+        "nombre": "Ochieng",
+        "url": "https://www.jornadaperfecta.com/jugador/ochieng",
+        "motivo_lesion": "Esguince en el tobillo",
+        "vuelta_estimada": "Principios de enero",
+        "posicion": "DL",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/ochieng"
       },
       {
         "nombre": "Barrenetxea",
@@ -741,22 +741,6 @@
     "escudo_url": "https://cdn.biwenger.com/i/t/17.png",
     "escudo_title": "Sevilla",
     "jugadores": [
-      {
-        "nombre": "Marcão",
-        "url": "https://www.jornadaperfecta.com/jugador/marcao",
-        "motivo_lesion": "Lesión recto anterior del cuádriceps derecho",
-        "vuelta_estimada": "Mediados de diciembre",
-        "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/marcao"
-      },
-      {
-        "nombre": "Isaac Romero",
-        "url": "https://www.jornadaperfecta.com/jugador/isaac-romero",
-        "motivo_lesion": "Molestias musculares",
-        "vuelta_estimada": "Vuelta indefinida",
-        "posicion": "DL",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/isaac-romero"
-      },
       {
         "nombre": "Sierra",
         "url": "https://www.jornadaperfecta.com/jugador/sierra",
@@ -798,36 +782,20 @@
     "escudo_title": "Valencia",
     "jugadores": [
       {
-        "nombre": "Van Oevelen",
-        "url": "https://www.jornadaperfecta.com/jugador/van-oevelen",
-        "motivo_lesion": "Molestias en la rodilla",
-        "vuelta_estimada": "Mediados de diciembre",
-        "posicion": "PT",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/van-oevelen"
-      },
-      {
-        "nombre": "Jesús Vázquez",
-        "url": "https://www.jornadaperfecta.com/jugador/jesus-vazquez",
-        "motivo_lesion": "Lesión en la musculatura del aductor de su pierna derecha",
-        "vuelta_estimada": "Mediados de diciembre",
-        "posicion": "DF",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/jesus-vazquez"
-      },
-      {
-        "nombre": "Dieng",
-        "url": "https://www.jornadaperfecta.com/jugador/dieng",
-        "motivo_lesion": "Lesión muscular a nivel de isquiotibiales de la pierna derecha",
-        "vuelta_estimada": "Vuelta indefinida",
-        "posicion": "MC",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/dieng"
-      },
-      {
         "nombre": "Diego López",
         "url": "https://www.jornadaperfecta.com/jugador/diego-lopez",
         "motivo_lesion": "Rotura del ligamento cruzado anterior de la rodilla derecha",
         "vuelta_estimada": "Principios de enero",
         "posicion": "DL",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/diego-lopez"
+      },
+      {
+        "nombre": "Dieng",
+        "url": "https://www.jornadaperfecta.com/jugador/dieng",
+        "motivo_lesion": "Lesión muscular a nivel de isquiotibiales de la pierna derecha",
+        "vuelta_estimada": "Mediados de enero",
+        "posicion": "MC",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/dieng"
       }
     ]
   },
@@ -838,10 +806,18 @@
     "escudo_title": "Villarreal",
     "jugadores": [
       {
+        "nombre": "Buchanan",
+        "url": "https://www.jornadaperfecta.com/jugador/buchanan",
+        "motivo_lesion": "lesión en el bíceps femoral de su pierna derecha",
+        "vuelta_estimada": "Vuelta indefinida",
+        "posicion": "MC",
+        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/buchanan"
+      },
+      {
         "nombre": "Veiga",
         "url": "https://www.jornadaperfecta.com/jugador/veiga",
         "motivo_lesion": "Hiperextensión en su rodilla derecha",
-        "vuelta_estimada": "Finales de diciembre",
+        "vuelta_estimada": "Principios de enero",
         "posicion": "DF",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/veiga"
       },
@@ -852,14 +828,6 @@
         "vuelta_estimada": "Principios de marzo",
         "posicion": "MC",
         "url_noticia": "https://www.jornadaperfecta.com/blog/tag/saliba"
-      },
-      {
-        "nombre": "Buchanan",
-        "url": "https://www.jornadaperfecta.com/jugador/buchanan",
-        "motivo_lesion": "lesión en el bíceps femoral de su pierna derecha",
-        "vuelta_estimada": "Vuelta indefinida",
-        "posicion": "MC",
-        "url_noticia": "https://www.jornadaperfecta.com/blog/tag/buchanan"
       },
       {
         "nombre": "Diatta",
